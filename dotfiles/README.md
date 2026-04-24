@@ -5,3 +5,7 @@ there are 3 parts to this
 
 feedback that I recieved, were all organize / make neater and easier to read
 I did those things, and made sure I kept it well organized
+
+I renmaed multiple files to make it easier to read and understand as well
+
+I also made only one README, which expalins how i did things
